@@ -5,4 +5,5 @@
     control repo design slik som i lab 6 Patterns for Provisioning and Updating Servers
     
 ***
-Test
+### Boot script: Puppet master
+!#/bin/bash

@@ -1,4 +1,4 @@
-Welcome to the Puppet-CouchDB wiki!
+# Welcome to the Puppet-CouchDB wiki!
 
 ### Infrastructure as Code:
  * Provisioning servers with OpenStack Heat.

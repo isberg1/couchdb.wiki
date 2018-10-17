@@ -18,3 +18,8 @@ The servers run bootscripts on startup.
  * couchDB -> installs puppet agents
 
 All servers are defined to a role, and puppet uses self-signed certs, they wil get the rest of their configuration from puppet.
+
+
+Link to [control-repo](https://github.com/mats93/control-repo)
+
+Link to [OpenStack-Heat](https://github.com/isberg1/Openstack-HEAT)

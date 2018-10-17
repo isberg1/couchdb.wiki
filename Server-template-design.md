@@ -9,6 +9,6 @@
 ***
 Openstack Heat creates the following:
  * 1 router
- * subnet in the range 
+ * subnet 192.168.180.0/24
  * 5 couchDB servers (0-5)
  * 1 manager (puppet master)

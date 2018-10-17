@@ -10,3 +10,4 @@
 
 ***
 ### Boot script: CouchDB servere
+!#/bin/bash

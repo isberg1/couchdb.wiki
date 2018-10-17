@@ -5,7 +5,9 @@
     automatisk instalert puppet(boot script)
     bruker openstack sin dns tjeneste
     security groupes exsiterer alerede
+
 ***
+### Boot script: CouchDB servere (Puppet agent)
 ```
 #!/bin/bash -v
 

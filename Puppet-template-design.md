@@ -7,7 +7,7 @@
 ***
 ### Boot script: Puppet master
 !#/bin/bash
-
+testing
 ***
 ### Boot script: CouchDB servere
 !#/bin/bash

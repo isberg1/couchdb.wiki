@@ -16,4 +16,6 @@ large portions of the templates. we had problems with removing the unneeded node
 where dependencies in other files. Eventually we manage to create a stack successfully. But now we encountered problems
 with things like DNS name resolution, unknown puppet resource types and puppet master and agent communication.
 
+Since we tried to make our own, smaller version of the 'lab 11', we removed alot of the modules in the Puppetfile. This caused troubles for us, since we were missing modules needed by the profile definitions. After some trial and error, we got a version of the 'control-repo' running. 
+
 

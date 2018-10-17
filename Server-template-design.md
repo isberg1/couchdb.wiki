@@ -12,3 +12,9 @@ Openstack Heat creates the following:
  * subnet 192.168.180.0/24
  * 5 couchDB servers (0-5)
  * 1 manager (puppet master)
+
+The servers run bootscripts on startup.
+ * Manager -> Installs puppetserver and r10k.
+ * couchDB -> installs puppet agents
+
+All servers are defined to a role, and puppet uses self-signed certs, they wil get the rest of their configuration from puppet.

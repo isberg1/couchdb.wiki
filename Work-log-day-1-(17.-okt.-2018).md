@@ -1,7 +1,7 @@
 we agreed on using 3 git-hub repos for the project
-  puppet module: https://github.com/isberg1/Puppet-CouchDB
-  HEAT template: https://github.com/isberg1/Openstack-HEAT
-  Control-repo: https://github.com/mats93/control-repo
+* puppet module: https://github.com/isberg1/Puppet-CouchDB
+* HEAT template: https://github.com/isberg1/Openstack-HEAT
+* Control-repo: https://github.com/mats93/control-repo
 
 For the project we would  use the Work style introduced in lab 6. we will do our coding on 1
 computer. push the result to our git control-repo. and r10 would pull it down to the puppet master, who would

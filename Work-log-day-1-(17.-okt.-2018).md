@@ -18,4 +18,11 @@ with things like DNS name resolution, unknown puppet resource types and puppet m
 
 Since we tried to make our own, smaller version of the 'lab 11', we removed alot of the modules in the Puppetfile. This caused troubles for us, since we were missing modules needed by the profile definitions. After some trial and error, we got a version of the 'control-repo' running. 
 
+our last task was to find a couchDB module to work on, and to find things we could improvements 
+chosen moduel: https://forge.puppet.com/zpetr/couchdb
+
+tasks to do 
+* rewrite the module to only minialy use the "exec" resource
+* make suport for cluster
+* move data to hiera
 

@@ -50,7 +50,7 @@ class { 'r10k':
   version => '2.6.4',
   sources => {
     'puppet' => {
-      'remote'  => 'git@YOUR_CHOSEN_ID:USERNAME/control-repo.git',
+      'remote'  => 'git@controlRepoRead:Mats93/control-repo.git',
       'basedir' => '/etc/puppetlabs/code/environments',
       'prefix'  => false,
     },
@@ -71,6 +71,8 @@ cd /etc/puppetlabs/code/environments/production/
 ***
 ### Kopiering av SSH:
 ```
+# mkdir /root/.ssh ?
+
 echo "Host controlRepoRead
  Hostname github.com
  StrictHostKeyChecking no

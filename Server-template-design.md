@@ -43,6 +43,7 @@ apt-get -y install puppetserver
 /opt/puppetlabs/bin/puppet config set runinterval 300 --section main
 /opt/puppetlabs/bin/puppet config set autosign true --section master
 # keys for hiera-eyaml TBA...
+mkdir /root/.ssh
 # r10 and control-repo:
 /opt/puppetlabs/bin/puppet module install puppet-r10k
 cat <<EOF > /var/tmp/r10k.pp

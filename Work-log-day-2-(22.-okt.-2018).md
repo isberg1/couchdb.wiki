@@ -14,5 +14,5 @@ We created a smal puppet file to install CouchDB, and it worked.
 
 We used "PDK new module couchdb" to generate the files and folders in the repo, and added the 'testing' branch.
 
-We added the repository 'master' branch in the Puppetfile of our control-repo. This repo is now pulled when running "r10k deploy environment -pv"
+We added the repository 'master' branch in the Puppetfile of our control-repo. This repo is now pulled when running "r10k deploy environment -pv".
 

@@ -19,7 +19,7 @@ We added the repository 'master' branch in the Puppetfile of our control-repo. T
 ***
 we agreed on the following work plan:
 
-make a backlog of possible tasks to do based on features found in the official documentation [(link)]http://docs.couchdb.org/en/latest/index.html)
+make a backlog of possible tasks to do based on features found in the official documentation [(link)](http://docs.couchdb.org/en/latest/index.html)
 
 try to get Erik Hjelmås to help us with prioritizing the backlog tasks.
 

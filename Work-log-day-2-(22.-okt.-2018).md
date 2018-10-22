@@ -8,5 +8,5 @@ We had trubles with the dependencies of the modules. After trying multiple versi
 
 To get a better understanding of the CouchDB application, we tried to install it manually, we followed to instructions at [the official documentation site](http://docs.couchdb.org/en/latest/install/unix.html#installation-using-the-apache-couchdb-convenience-binary-packages)
 
-We created a wiki to describe the steps taken to install it [link]()
+We created a wiki to describe the steps taken to install it [link](https://github.com/isberg1/Puppet-CouchDB/wiki/Manual-installation-of-CouchDB)
 

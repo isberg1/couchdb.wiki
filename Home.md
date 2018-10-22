@@ -1,8 +1,12 @@
-# Welcome to the Puppet-CouchDB wiki!
+# Welcome to the Puppet-CouchDB wiki
 ***
 ## Table of contents:
  1. [Installation of CouchDB](https://github.com/isberg1/Puppet-CouchDB/wiki/Installation-of-CouchDB)
- 2. []
+ 2. [Puppet template design](https://github.com/isberg1/Puppet-CouchDB/wiki/Puppet-template-design)
+ 3. [Server template design](https://github.com/isberg1/Puppet-CouchDB/wiki/Server-template-design)
+ 4. [Work-log day 1](https://github.com/isberg1/Puppet-CouchDB/wiki/Work-log-day-1-(17.-okt.-2018))
+ 5. [Work-log day 2](https://github.com/isberg1/Puppet-CouchDB/wiki/Work-log-day-2-(22.-okt.-2018))
+
 ***
 ### Infrastructure as Code:
  * Provisioning servers with OpenStack Heat.

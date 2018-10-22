@@ -1,7 +1,7 @@
 # Welcome to the Puppet-CouchDB wiki
 
 ## Table of contents:
- 1. [Installation of CouchDB](https://github.com/isberg1/Puppet-CouchDB/wiki/Installation-of-CouchDB)
+ 1. [Manual installation of CouchDB](https://github.com/isberg1/Puppet-CouchDB/wiki/Manual-installation-of-CouchDB)
  2. [Project backlog](https://github.com/isberg1/Puppet-CouchDB/wiki/Project-backlog)
  3. [Puppet template design](https://github.com/isberg1/Puppet-CouchDB/wiki/Puppet-template-design)
  4. [Server template design](https://github.com/isberg1/Puppet-CouchDB/wiki/Server-template-design)

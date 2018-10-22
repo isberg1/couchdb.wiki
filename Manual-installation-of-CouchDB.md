@@ -40,7 +40,7 @@ From config-file:
 ### OpenStack Security Group:
 Must have the rule: 'Ingress on port 5984'
 
-## Start og check:
+## Start and check:
 ### Restart the service: 
 ```
 $ service couchdb restart

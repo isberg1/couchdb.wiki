@@ -1,1 +1,8 @@
-Temp
+We tried to test out existing Puppet modules for a couchDB installation, but was not succesfull to get them working.
+
+We tried the following modules from the [Puppet forge](https://forge.puppet.com/): 
+ * https://forge.puppet.com/zpetr/couchdb
+ * https://forge.puppet.com/jonbrouse/couchdb 
+
+We had trubles with the dependencies of the modules. After trying multiple version of the dependencies we gave up, and desided to make our own module from start.
+

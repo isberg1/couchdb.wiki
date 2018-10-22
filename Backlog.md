@@ -1,0 +1,1 @@
+make Puppet code for installing  couchDB on Ubuntu 18.04

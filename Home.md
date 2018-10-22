@@ -10,8 +10,8 @@
 
 ***
 ### Automatic deploy:
- * The infrastructure is created with OpenStack Heat [repo](https://github.com/isberg1/Openstack-HEAT)
+ * The infrastructure is created with OpenStack Heat [(repo)](https://github.com/isberg1/Openstack-HEAT)
  * User-data bootscripts installs puppet master and agents.
- * The puppet master uses r10k to pull a control-repo [repo](https://github.com/mats93/control-repo)
+ * The puppet master uses r10k to pull a control-repo [(repo)](https://github.com/mats93/control-repo)
  * The control-repo gets the CouchDB module from the 'master' branch, from the Puppetfile.
 ***

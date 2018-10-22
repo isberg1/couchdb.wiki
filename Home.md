@@ -1,8 +1,8 @@
 # Welcome to the Puppet-CouchDB wiki!
 ***
 ##### Table of Contents  
-[Headers](#Installation of CouchDB)  
-[Emphasis](#emphasis)  
+[Headers](#Headers)  
+[Emphasis](#Installation of CouchDB)  
 ...snip...    
 <a name="headers"/>
 ## Headers

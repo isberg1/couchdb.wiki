@@ -39,6 +39,6 @@ $ netstat -an | grep 5984
 Skal få outputen '0.0.0.0:5984'
 
 ### Test fra nettleseren: 
-gå til 'http://<ip-adresse>:5984/_utils/'
+gå til 'http://\<ip-adresse\>:5984/_utils/'
 
 ***

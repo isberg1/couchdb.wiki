@@ -1,5 +1,12 @@
 # Welcome to the Puppet-CouchDB wiki!
-
+***
+##### Table of Contents  
+[Headers](#headers)  
+[Emphasis](#emphasis)  
+...snip...    
+<a name="headers"/>
+## Headers
+***
 ### Infrastructure as Code:
  * Provisioning servers with OpenStack Heat.
  * Puppet as configuration-management tool.

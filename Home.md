@@ -9,8 +9,9 @@
  6. [Work-log day 2](https://github.com/isberg1/Puppet-CouchDB/wiki/Work-log-day-2-(22.-okt.-2018))
 
 ***
-### Infrastructure as Code:
- * Provisioning servers with OpenStack Heat.
- * Puppet as configuration-management tool.
- * Puppet server and agents are installed on the servers with 'user-data' scripts (bootscripts).
- * The rest of the installation are handled by Puppet, automatically.
+### Automatic deploy:
+ * The infrastructure is created with OpenStack Heat [repo](https://github.com/isberg1/Openstack-HEAT)
+ * User-data bootscripts installs puppet master and agents.
+ * We use r10k on the puppet master to pull a puppet-control repo, and assign roles the our servers [repo](https://github.com/mats93/control-repo)
+ * The control-repo gets the CouchDB module from the 'master' branch, from the Puppetfile.
+***

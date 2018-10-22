@@ -1,7 +1,8 @@
 # Welcome to the Puppet-CouchDB wiki!
 ***
 ## Table of contents:
- 1. [Test](https://github.com/isberg1/Puppet-CouchDB/wiki/Installation-of-CouchDB)
+ 1. [Installation of CouchDB](https://github.com/isberg1/Puppet-CouchDB/wiki/Installation-of-CouchDB)
+ 2. []
 ***
 ### Infrastructure as Code:
  * Provisioning servers with OpenStack Heat.

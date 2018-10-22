@@ -11,4 +11,6 @@ To get a better understanding of the CouchDB application, we tried to install it
 We created a wiki to describe the steps taken to install it [(link)](https://github.com/isberg1/Puppet-CouchDB/wiki/Manual-installation-of-CouchDB)
 ***
 We created a smal puppet file to install CouchDB, and it worked.
+We used "PDK new module couchdb" to generate the files and folders in the repo.
+We added the repository 'master' branch in the Puppetfile of our control-repo.
 

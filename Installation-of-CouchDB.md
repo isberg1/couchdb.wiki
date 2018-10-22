@@ -19,7 +19,6 @@ $ sudo apt-get update && sudo apt-get install couchdb
 ## Configurations:
 ### Change config to listen to all ports:
 ```
- $ vim /opt/couchdb/etc/default.ini
  $ vim /opt/couchdb/etc/default.d/10-bind-address.ini
 ```
 Change all 'bind-address' fields to '0.0.0.0'

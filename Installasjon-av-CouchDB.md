@@ -1,44 +1,44 @@
-# Manuell installasjon og oppsett av CouchDB
-## Installasjon:
-### Legg til repo:
+# Manuel installation and configuration of CouchDB
+## Installation:
+### Add couchdb repo:
 ```
 $ echo "deb https://apache.bintray.com/couchdb-deb bionic main" \
     | sudo tee -a /etc/apt/sources.list
 ```
 
-### Legg til repo nøkkel:
+### Add repo key:
 ```
 $ curl -L https://couchdb.apache.org/repo/bintray-pubkey.asc \
     | sudo apt-key add -
 ```
 
-###  Oppdater og installer pakken:
+###  Update and install the package:
 ```
 $ sudo apt-get update && sudo apt-get install couchdb
 ```
-## Konfigurasjon:
-### Endre konfig til å lytte på alle porter:
+## Configurations:
+### Change config to listen to all ports:
 ```
  $ vim /opt/couchdb/etc/default.ini
  $ vim /opt/couchdb/etc/default.d/10-bind-address.ini
 ```
-Her må du endra alle 'bind-address' felt til 0.0.0.0
+Change all 'bind-address' fields to '0.0.0.0'
 
 ### OpenStack Security Group:
-Må ha regelen: 'Ingress på port 5984'
+Must have the rule: 'Ingress on port 5984'
 
-## Start og sjekk:
-### Restart tjenesten: 
+## Start og check:
+### Restart the service: 
 ```
 $ service couchdb restart
 ```
-### Sjekk om bind-adress er korrekt:
+### Check if the bind-adress is correct:
 ```
 $ netstat -an | grep 5984
 ```
-Skal få outputen '0.0.0.0:5984'
+Should get the output '0.0.0.0:5984'
 
-### Test fra nettleseren: 
-gå til 'http://\<ip-adresse\>:5984/_utils/'
+### Test from browser: 
+'http://\<ip-adresse\>:5984/_utils/'
 
 ***

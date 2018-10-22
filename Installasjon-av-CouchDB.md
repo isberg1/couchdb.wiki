@@ -1,4 +1,4 @@
-# Manuell installasjon og oppsett av CouchDB.
+# Manuell installasjon og oppsett av CouchDB
 ## Installasjon:
 ### Legg til repo:
 ```

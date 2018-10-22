@@ -20,13 +20,21 @@ $ sudo DEBIAN_FRONTEND=noninteractive apt-get -yq install couchdb
 ## Configurations:
 ### Creates a admin user with password 'password': 
 ```
-$ curl -X PUT http://127.0.0.1:5984/_node/couchdb@<this-nodes-ip-address>/_config/admins/admin -d '"password"'
-$ cat /opt/couchdb/etc/local.ini | grep admin
+From curl:
+  $ curl -X PUT http://127.0.0.1:5984/_node/couchdb@127.0.0.1/_config/admins/admin -d '"password"'
+
+From config-file:
+  $ vim /opt/couchdb/etc/local.ini
+  Change the [admins] field 'admin = password' 
 ```
 ### Sets the bind-address to '0.0.0.0':
 ```
-$ curl -X PUT http://admin:password@127.0.0.1:5984/_node/couchdb@127.0.0.1/_config/chttpd/bind_address -d '"0.0.0.0"'
-$ cat /opt/couchdb/etc/local.ini | grep 0.0.0.0
+From curl:
+  $ curl -X PUT http://admin:password@127.0.0.1:5984/_node/couchdb@127.0.0.1/_config/chttpd/bind_address -d '"0.0.0.0"'
+
+From config-file:
+  $ vim /opt/couchdb/etc/local.ini
+  Change the [chttpd] field 'bind-address = 0.0.0.0' 
 ```
 
 ### OpenStack Security Group:

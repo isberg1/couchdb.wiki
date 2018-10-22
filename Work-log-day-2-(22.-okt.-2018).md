@@ -16,3 +16,11 @@ We used "PDK new module couchdb" to generate the files and folders in the repo, 
 
 We added the repository 'master' branch in the Puppetfile of our control-repo. This repo is now pulled when running "r10k deploy environment -pv".
 
+***
+we agreed on the following work plan:
+
+make a backlog of possible tasks to do based on features found in the official documentation [(link)]http://docs.couchdb.org/en/latest/index.html)
+
+try to get Erik Hjelmås to help us with prioritizing the backlog tasks.
+
+make puppet code for implementing those tasks.

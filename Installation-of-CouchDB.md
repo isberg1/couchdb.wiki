@@ -12,9 +12,9 @@ $ curl -L https://couchdb.apache.org/repo/bintray-pubkey.asc \
     | sudo apt-key add -
 ```
 
-###  Update and install the package:
+###  Update and install the package (skip wizard):
 ```
-$ sudo apt-get update && sudo apt-get install couchdb
+$ sudo apt-get update && sudo apt-get install -y --no-install-recommends couchdb
 ```
 ## Configurations:
 ### Change config to listen to all ports:

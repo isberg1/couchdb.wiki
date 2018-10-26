@@ -7,7 +7,7 @@ changes in config to be made in
 or
 "/opt/couchdb/etc/local.d/*.ini" ?????
 
-configurable features to alter in hiera
+configurable features in hiera
 * database_dir http://docs.couchdb.org/en/stable/config/couchdb.html
 * default_security http://docs.couchdb.org/en/stable/config/couchdb.html
 * file_compression http://docs.couchdb.org/en/stable/config/couchdb.html

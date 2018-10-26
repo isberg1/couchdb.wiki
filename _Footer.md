@@ -22,7 +22,6 @@ configurable features to alter in hiera
 * Server Administration http://docs.couchdb.org/en/stable/config/auth.html
 * Authentication Configuration http://docs.couchdb.org/en/stable/config/auth.html
 * Logging options http://docs.couchdb.org/en/stable/config/logging.html
-* 
  
 
 

@@ -15,11 +15,9 @@ we locked down the execution of the installing manuscript to a strictly sequenti
 
 ```
 changes in config to be made in 
-
-
-"/opt/couchdb/etc/local.ini" 
-or
-"/opt/couchdb/etc/local.d/*.ini" ?????
+ -"/opt/couchdb/etc/local.ini" 
+  or
+ -"/opt/couchdb/etc/local.d/*.ini"
 
 configurable features in hiera
 * database_dir http://docs.couchdb.org/en/stable/config/couchdb.html

@@ -8,7 +8,7 @@
  5. [Work-log day 1](https://github.com/isberg1/Puppet-CouchDB/wiki/Work-log-day-1-(17.-okt.-2018))
  6. [Work-log day 2](https://github.com/isberg1/Puppet-CouchDB/wiki/Work-log-day-2-(22.-okt.-2018))
  7. [Work-log day 3](https://github.com/isberg1/couchdb/wiki/Work-log-day-3-(26.okt.2018))
- 8. [Work-log day 4]()
+ 8. [Work-log day 4](https://github.com/isberg1/couchdb/wiki/Work-log-day-4-(29.-okt.-2018))
  9. [Work-log day 5]()
 
 ***

@@ -13,4 +13,6 @@ This, we canged to:
 
 the error are no longer appearing at installation time. and we are able to run "puppet agent -t" repeatedly without any problems
 
-For unknown reasons it now takes about 15 min for our manager node to become an opperationall puppet master. last work day this was done in under 5 min. From the instance log, it looks like the 'r10k deploy' commands is causing the long wait times, maybe there is a network issue or the repo has grown to large, with all its dependencies.
+For unknown reasons it now takes about 15 min for our manager node to become an opperationall puppet master. last work day this was done in under 5 min. and it takes 30 min before we are able to run "puppet agent -t" successfully.
+
+From the instance log, it looks like the 'r10k deploy' commands is causing the long wait times, maybe there is a network issue or the repo has grown to large, with all its dependencies.

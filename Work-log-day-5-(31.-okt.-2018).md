@@ -12,3 +12,5 @@ this we canged to:
 * command => '/usr/bin/wget  -q https://couchdb.apache.org/repo/bintray-pubkey.asc  -O /tmp/key;apt-key add /tmp/key;rm /tmp/key',    
 
   
+
+for unknown reasons it now takes about 15 min for our manager node to become an opperationall puppet master. last work day this was done in under 5 min

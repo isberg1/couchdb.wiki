@@ -11,8 +11,10 @@ to be the exec of
 This, we canged to:
 * command => '/usr/bin/wget  -q https://couchdb.apache.org/repo/bintray-pubkey.asc  -O /tmp/key;apt-key add /tmp/key;rm /tmp/key',    
 
-the error are no longer appearing at installation time. and we are able to run "puppet agent -t" repeatedly without any problems
+The error are no longer appearing at installation time. and we are able to run "puppet agent -t" repeatedly without any problems
 
 For unknown reasons it now takes about 15 min for our manager node to become an opperationall puppet master. last work day this was done in under 5 min. and it takes 30 min before we are able to run "puppet agent -t" successfully on the couchDB node.
 
 From the instance log, it looks like the 'r10k deploy' commands is causing the long wait times, maybe there is a network issue or the repo has grown to large, with all its dependencies.
+
+For testing we use jenkins, the jenkins server will test with PDK validate metadata, puppet and PDK unit test.

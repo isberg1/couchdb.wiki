@@ -5,12 +5,12 @@
  2.  [Project backlog](https://github.com/isberg1/Puppet-CouchDB/wiki/Project-backlog)
  3.  [Puppet template design](https://github.com/isberg1/Puppet-CouchDB/wiki/Puppet-template-design)
  4.  [Server template design](https://github.com/isberg1/Puppet-CouchDB/wiki/Server-template-design)
- 5.  [Work-log day  1](https://github.com/isberg1/Puppet-CouchDB/wiki/Work-log-day-1-(17.-okt.-2018))
- 6.  [Work-log day  2](https://github.com/isberg1/Puppet-CouchDB/wiki/Work-log-day-2-(22.-okt.-2018))
- 7.  [Work-log day  3](https://github.com/isberg1/couchdb/wiki/Work-log-day-3-(26.okt.2018))
- 8.  [Work-log day  4](https://github.com/isberg1/couchdb/wiki/Work-log-day-4-(29.-okt.-2018))
- 9.  [Work-log day  5](https://github.com/isberg1/couchdb/wiki/Work-log-day-5-(31.-okt.-2018))
- 10. [Work-log day 10](https://github.com/isberg1/couchdb/wiki/Work-log-day-6-(2.-nov.-2018))
+ 5.  [Work-log day 1](https://github.com/isberg1/Puppet-CouchDB/wiki/Work-log-day-1-(17.-okt.-2018))
+ 6.  [Work-log day 2](https://github.com/isberg1/Puppet-CouchDB/wiki/Work-log-day-2-(22.-okt.-2018))
+ 7.  [Work-log day 3](https://github.com/isberg1/couchdb/wiki/Work-log-day-3-(26.okt.2018))
+ 8.  [Work-log day 4](https://github.com/isberg1/couchdb/wiki/Work-log-day-4-(29.-okt.-2018))
+ 9.  [Work-log day 5](https://github.com/isberg1/couchdb/wiki/Work-log-day-5-(31.-okt.-2018))
+ 10. [Work-log day 6](https://github.com/isberg1/couchdb/wiki/Work-log-day-6-(2.-nov.-2018))
 
 ***
 ### Automatic deploy:

@@ -11,7 +11,6 @@
  8.  [Work-log day 4](https://github.com/isberg1/couchdb/wiki/Work-log-day-4-(29.-okt.-2018))
  9.  [Work-log day 5](https://github.com/isberg1/couchdb/wiki/Work-log-day-5-(31.-okt.-2018))
  10. [Work-log day 6](https://github.com/isberg1/couchdb/wiki/Work-log-day-6-(2.-nov.-2018))
- 11. [Work-log day 7](https://github.com/isberg1/couchdb/wiki/Work-log-day-6-(2.-nov.-2018))
 ***
 ### Automatic deploy:
  * The infrastructure is created with OpenStack Heat [(repo)](https://github.com/isberg1/Openstack-HEAT)

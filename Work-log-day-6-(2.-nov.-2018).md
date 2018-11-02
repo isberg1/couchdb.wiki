@@ -17,5 +17,4 @@ We tried to use Hiera for our apt settings (repository and key for the repo), bu
 
 Because of the many troubles we had with getting the installation and configruation to work, we did not have time to implement the cluster functionality. 
 
-
  

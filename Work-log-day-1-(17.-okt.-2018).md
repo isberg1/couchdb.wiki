@@ -1,6 +1,6 @@
-We agreed on using 3 git-hub repos for the project:
+We agreed on using 3 github repos for the project:
 * Puppet module: https://github.com/isberg1/Puppet-CouchDB
-* HEAT template: https://github.com/isberg1/Openstack-HEAT
+* HEAT templates: https://github.com/isberg1/Openstack-HEAT
 * Control-repo: https://github.com/mats93/control-repo
 
 For the project we would  use the Work style introduced in lab 6. We will do our coding on 1
